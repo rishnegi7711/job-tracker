@@ -30,6 +30,7 @@
     "dev": "tsx watch src/index.ts",
     "build": "prisma generate && tsc",
     "start": "node dist/index.js",
-    "test": "vitest"
+    "test": "vitest",
+    "seed": "tsx src/scripts/seed.ts"
   }
 }

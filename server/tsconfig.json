@@ -20,6 +20,7 @@
     "src/routes/**/*",
     "src/middleware/**/*",
     "src/lib/**/*",
+    "src/scripts/**/*",
   ],
   "exclude": ["node_modules", "dist", "src/generated", "src/**/*.test.ts"],
 }
