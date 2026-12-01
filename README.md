@@ -143,6 +143,12 @@ cd server && bunx prisma migrate deploy && bun run dev
 cd client && bun run dev
 ```
 
+Optional dev seed data: about 40 applications with postings, status history and interview rounds for one test user, `seed@applyd.dev` / `seedpassword123`. It replaces that user's data on each run and refuses any database host not on the dev allowlist in `server/src/scripts/seedGuard.ts`. Dev database only.
+
+```bash
+cd server && bun run seed
+```
+
 Checks:
 
 ```bash
