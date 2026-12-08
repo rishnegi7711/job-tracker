@@ -17,6 +17,7 @@ jobs:
       # Dummy values: env.ts exits without them. Not real secrets.
       DATABASE_URL: postgresql://ci:ci@localhost:5432/ci
       JWT_SECRET: ci-dummy-secret
+      ANTHROPIC_API_KEY: ci-dummy-key
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7

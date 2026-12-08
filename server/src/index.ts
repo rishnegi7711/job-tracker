@@ -4,6 +4,7 @@ import express = require("express");
 import cors = require("cors");
 import protect from "./middleware/protect";
 import applicationRouter from "./routes/applications";
+import fitRouter from "./routes/fit";
 
 const app = express();
 const PORT = env.PORT || 3000;
@@ -26,6 +27,7 @@ app.use(
 
 app.use("/api/auth", authRouter);
 app.use("/api/applications", applicationRouter);
+app.use("/api/fit", fitRouter);
 
 app.get("/health", (req, res) => {
   res.json({ status: "ok" });
